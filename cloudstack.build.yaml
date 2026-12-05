@@ -1,0 +1,3 @@
+stack: maven-library
+commands:
+  verify: mvn -B -s maven-settings.xml verify
